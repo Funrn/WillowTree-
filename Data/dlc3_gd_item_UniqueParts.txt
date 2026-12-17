@@ -1,0 +1,114 @@
+[Title.Title_VladofLoyaltyDeck]
+PartName="Vladof 强化Mod"
+[Title.Title_TorgueLoyaltyDeck]
+PartName="Torgue 强化Mod"
+[Title.Title_TedioreLoyaltyDeck]
+PartName="Tediore 强化Mod"
+[Title.Title_SandSLoyaltyDeck]
+PartName="S&S 强化Mod"
+[Title.Title_PangolinLoyaltyDeck]
+PartName="Pangolin 强化Mod"
+[Title.Title_MaliwanLoyaltyDeck]
+PartName="Maliwan 强化Mod"
+[Title.Title_JakobsLoyaltyDeck]
+PartName="Jakobs 强化Mod"
+[Title.Title_HyperionLoyaltyDeck]
+PartName="Hyperion 强化Mod"
+[Title.Title_GearboxLoyaltyDeck]
+PartName="Gearbox 强化Mod"
+[Title.Title_EridianLoyaltyDeck]
+PartName="Eridian 强化Mod"
+[Title.Title_DahlLoyaltyDeck]
+PartName="Dahl 强化Mod"
+[Title.Title_AtlasLoyaltyDeck]
+PartName="Atlas 强化Mod"
+[Title.Title_AnshinLoyaltyDeck]
+PartName="Anshin 强化Mod"
+[Prefix.Prefix_Loyalty_Gearbox_Roland]
+PartName="工程师"
+[Prefix.Prefix_Loyalty_Gearbox_Lilith]
+[Prefix.Prefix_Loyalty_Gearbox]
+PartName="独行客"
+[Prefix.Prefix_Loyalty_Eridian_EridianWarrior]
+PartName="Eridian战士"
+[Prefix.Prefix_Command_Roland_Marine]
+PartName="陆战兵"
+[Prefix.Prefix_Command_Mordecai_TruxicanWrestler]
+PartName="Truxican斗士"
+[Prefix.Prefix_Command_Lilith_Specter]
+PartName="幽魂"
+[Prefix.Prefix_Command_Brick_Ogre]
+PartName="食人魔"
+[Body_Loyalty.Loyalty_Roland_Vladof]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Roland_SandS]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Roland_Atlas]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Mordecai_Jakobs]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Mordecai_Hyperion]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Mordecai_Anshin]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Lilith_Maliwan]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Lilith_Eridian]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Lilith_Dahl]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Brick_Torgue]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Brick_Tediore]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Loyalty.Loyalty_Brick_Pangolin]
+Rarity=""
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost6_Legendary"
+[Body_Loyalty.Loyalty_All_Gearbox]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Command.Roland_Dahl_Marine]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Command.Mordecai_SandS_Truxican]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Command.Lilith_Hyperion_Specter]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[Body_Command.Brick_Torgue_Ogre]
+Rarity=2
+CashValueModifier="gd_Balance_Inventory.Cost_ClassMod.ClassModPartCost2_Uncommon"
+[A_Item.Item_LoyaltyDeck_Roland]
+BaseCashValueModifier=100
+[A_Item.Item_LoyaltyDeck_Mordecai]
+BaseCashValueModifier=100
+[A_Item.Item_LoyaltyDeck_Lilith]
+BaseCashValueModifier=100
+[A_Item.Item_LoyaltyDeck_Gearbox]
+BaseCashValueModifier=100
+[A_Item.Item_LoyaltyDeck_Brick]
+BaseCashValueModifier=100
+[Shield.body3_Pangolin_Ironclad]
+Rarity=50
+[Shield.body4_Anshin_Rose]
+Rarity=50
+[Shield.body4_Atlas_Omega]
+Rarity=50
+[Title.Title_P_Anshin_Rose]
+Rarity=50
+[Title.Title_P_Pangolin_Ironclad]
+Rarity=50
+[Title.Title_U_Atlas_Omega]
+Rarity=50

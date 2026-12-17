@@ -1,0 +1,125 @@
+[A_Item.ElementalArtifact_Brick]
+UseFailureCharacterMessage="You must be a %s to use this item."
+ItemName=""
+PickupMessage="Elemental Artifact"
+PickupMessageWithLevel="You got %s (Level %d)"
+UseFailureLevelMessage="You must be at least level %d to use this item."
+UseFailureConstraintsMessage="You cannot use this item."
+NoManufacturerName="通用"
+Description="强化布里克的狂暴技能。"
+NoConstraintText=""
+Suffix=""
+BaseRarity=50
+Presentation="elemental"
+[A_Item.ElementalArtifact_Lilith]
+UseFailureCharacterMessage="You must be a %s to use this item."
+ItemName=""
+PickupMessage="Elemental Artifact"
+PickupMessageWithLevel="You got %s (Level %d)"
+UseFailureLevelMessage="You must be at least level %d to use this item."
+UseFailureConstraintsMessage="You cannot use this item."
+NoManufacturerName="通用"
+Description="强化莉莉丝的相位行走技能。"
+NoConstraintText=""
+Suffix=""
+BaseRarity=50
+Presentation="elemental"
+[A_Item.ElementalArtifact_Mordecai]
+UseFailureCharacterMessage="You must be a %s to use this item."
+ItemName=""
+PickupMessage="Elemental Artifact"
+PickupMessageWithLevel="You got %s (Level %d)"
+UseFailureLevelMessage="You must be at least level %d to use this item."
+UseFailureConstraintsMessage="You cannot use this item."
+NoManufacturerName="通用"
+Description="强化莫迪凯的血翼技能。"
+NoConstraintText=""
+Suffix=""
+BaseRarity=50
+Presentation="elemental"
+[A_Item.ElementalArtifact_Roland]
+UseFailureCharacterMessage="You must be a %s to use this item."
+ItemName=""
+PickupMessage="Elemental Artifact"
+PickupMessageWithLevel="You got %s (Level %d)"
+UseFailureLevelMessage="You must be at least level %d to use this item."
+UseFailureConstraintsMessage="You cannot use this item."
+NoManufacturerName="通用"
+Description="强化罗兰的天蝎炮塔技能。"
+NoConstraintText=""
+Suffix=""
+BaseRarity=50
+Presentation="elemental"
+[Body.Body_RequiredShared]
+PartName=""
+Rarity=0
+[LeftSide.LeftSide_Level1]
+PartName=""
+Description="1 级元素升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=0
+[LeftSide.LeftSide_Level2]
+PartName=""
+Description="2 级元素升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=2
+[LeftSide.LeftSide_Level3]
+PartName=""
+Description="3 级元素升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=4
+[LeftSide.LeftSide_Level4]
+PartName=""
+Description="4 级元素升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=6
+[LeftSide.LeftSide_Level5]
+PartName=""
+Description="5 级元素升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=8
+[LeftSide.LeftSide_Level6]
+PartName=""
+Description="6 级元素升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=10
+[Prefix.Prefix_Corrosive]
+PartName="腐蚀"
+[Prefix.Prefix_Explosive]
+PartName="爆炸"
+[Prefix.Prefix_Incendiary]
+PartName="燃烧"
+[Prefix.Prefix_Shock]
+PartName="电击"
+[RightSide.RightSide_Corrosive]
+PartName=""
+Description="附加腐蚀伤害。"
+NoConstraintText=""
+Suffix=""
+Rarity=0
+[RightSide.RightSide_Explosive]
+PartName=""
+Description="附加爆炸伤害。"
+NoConstraintText=""
+Suffix=""
+Rarity=0
+[RightSide.RightSide_Incendiary]
+PartName=""
+Description="附加燃烧伤害。"
+NoConstraintText=""
+Suffix=""
+Rarity=0
+[RightSide.RightSide_Shock]
+PartName=""
+Description="附加电击伤害。"
+NoConstraintText=""
+Suffix=""
+Rarity=0
+[Title.Title_Artifact]
+PartName="神器"

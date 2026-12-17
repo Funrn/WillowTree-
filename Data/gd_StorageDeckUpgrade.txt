@@ -1,0 +1,119 @@
+[A_Item.INV_SDU_Ammo]
+UseFailureCharacterMessage="You must be a %s to use this item."
+ItemName=""
+PickupMessage=""
+PickupMessageWithLevel="You got %s (Level %d)"
+UseFailureLevelMessage="You must be at least level %d to use this item."
+UseFailureConstraintsMessage="You cannot use this item."
+NoManufacturerName="通用"
+Presentation="sdu"
+[INV_InventorySpace.INV_InventorySpace]
+UseFailureCharacterMessage="You must be a %s to use this item."
+ItemName="背包 SDU"
+PickupMessage="Your Carrying Capacity has Expanded!"
+PickupMessageWithLevel="You got %s (Level %d)"
+UseFailureLevelMessage="You must be at least level %d to use this item."
+UseFailureConstraintsMessage="You cannot use this item."
+NoManufacturerName="通用"
+Description="提升背包容量。"
+NoConstraintText=""
+Suffix=""
+BaseRarity=170
+Presentation="sdu"
+[INV_WeaponEquip.INV_WeaponEquip_Level_1]
+UseFailureCharacterMessage="You must be a %s to use this item."
+ItemName="武器槽 SDU"
+PickupMessage="Storage Deck Upgrade - Weapon Equip Slot"
+PickupMessageWithLevel="You got %s (Level %d)"
+UseFailureLevelMessage="You must be at least level %d to use this item."
+UseFailureConstraintsMessage="You cannot use this item."
+NoManufacturerName="通用"
+Description="增加你可装备的武器数量。"
+NoConstraintText=""
+Suffix=""
+BaseRarity=170
+Presentation="sdu"
+[LeftSide.LeftSide_Level1]
+PartName=""
+Description="1 级弹药升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=2
+[LeftSide.LeftSide_Level2]
+PartName=""
+Description="2 级弹药升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=5
+[LeftSide.LeftSide_Level3]
+PartName=""
+Description="3 级弹药升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=11
+[LeftSide.LeftSide_Level4]
+PartName=""
+Description="4 级弹药升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=16
+[LeftSide.LeftSide_Level5]
+PartName=""
+Description="5 级弹药升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=50
+[LeftSide.LeftSide_Level6]
+PartName=""
+Description="6 级弹药升级。"
+NoConstraintText=""
+Suffix=""
+Rarity=61
+[Prefix.Prefix_Grenade]
+PartName="手雷 SDU"
+[Prefix.Prefix_Launcher]
+PartName="火箭筒 SDU"
+[Prefix.Prefix_none]
+PartName="无"
+[Prefix.Prefix_Repeater]
+PartName="自动手枪 SDU"
+[Prefix.Prefix_Revolver]
+PartName="左轮手枪 SDU"
+[Prefix.Prefix_Rifle]
+PartName="战斗步枪 SDU"
+[Prefix.Prefix_Shotgun]
+PartName="霰弹枪 SDU"
+[Prefix.Prefix_SMG]
+PartName="冲锋枪 SDU"
+[Prefix.Prefix_Sniper]
+PartName="狙击枪 SDU"
+[RightSide.RightSide_Combat_Rifle]
+PartName=""
+[RightSide.RightSide_Grenade]
+PartName=""
+[RightSide.RightSide_Launcher]
+PartName=""
+[RightSide.RightSide_Repeater]
+PartName=""
+[RightSide.RightSide_Revolver]
+PartName=""
+[RightSide.RightSide_Shotgun]
+PartName=""
+[RightSide.RightSide_SMG]
+PartName=""
+[RightSide.RightSide_Sniper]
+PartName=""
+[Title.Title_AmmoStorageUpgrade]
+PartName="弹药携带量升级"
+[Title.Title_Level_1]
+PartName="- 等级 1"
+[Title.Title_Level_2]
+PartName="- 等级 2"
+[Title.Title_Level_3]
+PartName="- 等级 3"
+[Title.Title_Level_4]
+PartName="- 等级 4"
+[Title.Title_Level_5]
+PartName="- 等级 5"
+[Title.Title_Level_6]
+PartName="- 等级 6"

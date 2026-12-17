@@ -1,0 +1,14 @@
+[gd_skills_common.WeaponProficiencySkills.Skill_PistolProficiency]
+SkillName="手枪类熟练度"
+[gd_skills_common.WeaponProficiencySkills.Skill_ShotgunProficiency]
+SkillName="霰弹枪熟练度"
+[gd_skills_common.WeaponProficiencySkills.Skill_SMGProficiency]
+SkillName="冲锋枪熟练度"
+[gd_skills_common.WeaponProficiencySkills.Skill_CombatRifleProficiency]
+SkillName="战斗步枪熟练度"
+[gd_skills_common.WeaponProficiencySkills.Skill_SniperRifleProficiency]
+SkillName="狙击枪熟练度"
+[gd_skills_common.WeaponProficiencySkills.Skill_RocketLauncherProficiency]
+SkillName="火箭筒熟练度"
+[gd_skills_common.WeaponProficiencySkills.Skill_EridanWeaponProficiency]
+SkillName="外星枪熟练度"

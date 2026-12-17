@@ -1,0 +1,41 @@
+[A_Item.INV_BankUpgrade_01]
+Description="购买可将银行格位提升到 15 个。"
+NoConstraintText=""
+Suffix=""
+
+[A_Item.INV_BankUpgrade_02]
+Description="购买可将银行格位提升到 18 个。"
+NoConstraintText=""
+Suffix=""
+[A_Item.INV_BankUpgrade_03]
+Description="购买可将银行格位提升到 21 个。"
+NoConstraintText=""
+Suffix=""
+[A_Item.INV_BankUpgrade_04]
+Description="购买可将银行格位提升到 24 个。"
+NoConstraintText=""
+Suffix=""
+[A_Item.INV_BankUpgrade_05]
+Description="购买可将银行格位提升到 27 个。"
+NoConstraintText=""
+Suffix=""
+[A_Item.INV_BankUpgrade_06]
+Description="购买可将银行格位提升到 30 个。"
+NoConstraintText=""
+Suffix=""
+[A_Item.INV_BankUpgrade_07]
+Description="购买可将银行格位提升到 33 个。"
+NoConstraintText=""
+Suffix=""
+[A_Item.INV_BankUpgrade_08]
+Description="购买可将银行格位提升到 36 个。"
+NoConstraintText=""
+Suffix=""
+[A_Item.INV_BankUpgrade_09]
+Description="购买可将银行格位提升到 39 个。"
+NoConstraintText=""
+Suffix=""
+[A_Item.INV_BankUpgrade_10]
+Description="购买可将银行格位提升到 42 个。"
+NoConstraintText=""
+Suffix=""
